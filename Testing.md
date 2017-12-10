@@ -4,15 +4,15 @@ Assumptions: alice, bob, charlie, admin are already created
 
 ### A user related to another user
 **Follow another user**:
-1. Login as alice
+1. Login as bob
 2. click on the feeds icon next to Logout button on the top nav bar (right corner)
 3. The feeds sidebar is displayed
 4. click on the edit following button
-5. in the search box, type 'bob' and press the search button
-6. user 'bob' is displayed under the search box
-7. click on 'bob'
-8. user 'bob' is added to the list of following
-9. all activities performed by bob (such as creating a project, saving a markdown, editing a project ) start showing up in your feeds
+5. in the search box, type 'alice' and press the search button
+6. user 'alice' is displayed under the search box
+7. click on 'alice'
+8. user 'alice' is added to the list of following
+9. all activities performed by alice (such as creating a project, saving a markdown, editing a project ) start showing up in your feeds
 
 ---
 
@@ -46,7 +46,7 @@ Assumptions: alice, bob, charlie, admin are already created
 
 ### A user views all domain objects related to the user
 **View user's projects**:
-1. Login as 'bob'
+1. Login as 'alice'
 2. Click on the 'Projects' link in the nav bar
 3. A list of projects that bob is a part of is displayed
 4. Clicking on the project item will open the corresponding markdown editor for the project
@@ -55,9 +55,9 @@ Assumptions: alice, bob, charlie, admin are already created
 
 ### A user views all other users related to the user
 **View fellow project members and admins**:
-1. Login as 'bob'
+1. Login as 'alice'
 2. Click on the 'Projects' link in the nav bar
-3. A list of projects that bob is a part of is displayed
+3. A list of projects that alice is a part of is displayed
 4. Click on the gear icon to view the details of the project
 5. Expand the 'Users' section
 6. A list of other users who are also part of the project are displayed
@@ -66,7 +66,7 @@ Assumptions: alice, bob, charlie, admin are already created
 
 ### A user related to a domain object
 **Save markdown**:
-1. Login as 'bob'
+1. Login as 'alice'
 2. Click on the 'Projects' link in the nav bar
 3. Click on any project to open it in markdown editor
 4. Make some changes to the markdown
@@ -80,7 +80,7 @@ Assumptions: alice, bob, charlie, admin are already created
 Each project is related to a markdown file. A markdown file is created automatically when a project is created. 
 Each project has a 'Open in Editor' button at the top right corner of the project details page which will open the corresponding markdown file for the project
 
-1. Login as 'bob'
+1. Login as 'alice'
 2. Click on the 'Projects' link in the nav bar
 3. Click on the gear icon of any project
 4. The project details page is opened

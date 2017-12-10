@@ -24,6 +24,7 @@ Assumptions: alice, bob, charlie, admin are already created
 4. In the search box, enter a suitable search term (eg: 'car', 'phone')
 5. A list of available related icons are displayed
 
+---
 
 ### A user views details of a particular domain object listed in the search results
 **Search for icons**:
@@ -50,6 +51,7 @@ Assumptions: alice, bob, charlie, admin are already created
 3. A list of projects that bob is a part of is displayed
 4. Clicking on the project item will open the corresponding markdown editor for the project
 
+---
 
 ### A user views all other users related to the user
 **View fellow project members and admins**:
@@ -60,6 +62,7 @@ Assumptions: alice, bob, charlie, admin are already created
 5. Expand the 'Users' section
 6. A list of other users who are also part of the project are displayed
 
+---
 
 ### A user related to a domain object
 **Save markdown**:
@@ -69,6 +72,8 @@ Assumptions: alice, bob, charlie, admin are already created
 4. Make some changes to the markdown
 5. Click on the save button at the footer (bottom-right)
 6. Markdown is saved
+
+---
 
 ### A domain object related to another domain object
 **Project and Markdown file**:
@@ -81,6 +86,8 @@ Each project has a 'Open in Editor' button at the top right corner of the projec
 4. The project details page is opened
 5. Click on the 'Open in Editor' button to view, edit and save the corresponding markdown file
 
+---
+
 ### An admin creates a user
 1. Login as 'admin'
 2. Click on the 'Admin' link  in the top nav bar
@@ -89,11 +96,15 @@ Each project has a 'Open in Editor' button at the top right corner of the projec
 5. Click on the + plus on the left side
 6. The user is created
 
+---
+
 ### An admin lists all users
 1. Login as 'admin'
 2. Click on the 'Admin' link  in the top nav bar
 3. Click on the 'Users' tab
 4. A list of all available users are displayed
+
+---
 
 ### An admin edits/updates a particular user
 1. Login as 'admin'
@@ -102,6 +113,8 @@ Each project has a 'Open in Editor' button at the top right corner of the projec
 4. From the list of users, click on any of the user
 5. The user's profile page is displayed
 6. Make changes to the fields and click the 'update' button
+
+---
 
 ### An admin removes a user
 1. Login as 'admin'
